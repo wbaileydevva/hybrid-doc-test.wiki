@@ -1,5 +1,5 @@
 site_name: 'Test Docs Only Repo'
-docs_dir: .
+docs_dir: '.'
 
 # Navigation structure
 nav:
