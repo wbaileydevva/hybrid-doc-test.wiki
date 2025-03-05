@@ -5,6 +5,8 @@ nav:
   - Overview: "index.md"
   - FinOps: 
     - Tagging: "Home.md"
+  - Nested:
+    - Something: "sub-folder/nested-doc.md"
 
 
 plugins:
