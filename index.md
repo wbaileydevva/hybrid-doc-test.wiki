@@ -1,1 +1,3 @@
-This is the index page
+# Index
+
+The index page.

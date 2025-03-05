@@ -1,3 +1,3 @@
-# Random Page
+# Home Page
 
-some random doc!
+The home page.

@@ -1,3 +1,3 @@
 #nested doc
 
-nested!
+A nested doc.

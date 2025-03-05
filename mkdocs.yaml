@@ -6,7 +6,8 @@ nav:
   - FinOps: 
     - Tagging: "Home.md"
   - Nested:
-    - Something: "sub-folder/nested-doc.md"
+    - Something: "nested/nested-doc.md"
+    - Something Else: "nested/more-nesting/another-doc.md"
 
 
 plugins:
