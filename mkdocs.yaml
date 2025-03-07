@@ -3,11 +3,11 @@ site_name: 'Test Docs Only Repo'
 # Navigation structure
 nav:
   - Overview: "index.md"
-  - FinOps: 
-    - Tagging: "Home.md"
-  - Nested:
-    - Something: "nested/nested-doc.md"
-    - Something Else: "nested/more-nesting/another-doc.md"
+  - Something New: 
+    - Cool: "New-Page.md"
+  # - Nested:
+  #   - Something: "nested/nested-doc.md"
+  #   - Something Else: "nested/more-nesting/another-doc.md"
 
 
 plugins:
