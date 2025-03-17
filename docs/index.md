@@ -1,3 +1,0 @@
-# Index
-
-The index page.
